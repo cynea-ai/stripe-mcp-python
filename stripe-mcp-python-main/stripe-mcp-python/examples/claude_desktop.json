@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "stripe": {
+      "command": "stripe-mcp",
+      "env": {
+        "STRIPE_API_KEY": "sk_test_YOUR_TEST_KEY_HERE"
+      }
+    }
+  }
+}
